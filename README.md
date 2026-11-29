@@ -49,6 +49,12 @@ Notebook focado na classificação taxonômica de peixes de água doce utilizand
   * Arquivo GitHub: [Fishmorph_Dataset.ipynb](Fishmorph_Dataset.ipynb)
   * **Link do Colab:** [Abrir no Google Colab](https://colab.research.google.com/drive/1JU-8IZkwCSgwnMqH2FG_rxX5J-iz3-NN?usp=sharing)
 
+### 7. `KMeans_Iris_Aula_Guiada_Completa_Colab.ipynb`
+Atividade de Aprendizado de Máquina Não Supervisionado desenvolvida no Google Colab. O notebook explora uma das principais técnicas da área, o Clustering, utilizando o algoritmo K-Means, a biblioteca Scikit-learn e o conjunto de dados Iris. O objetivo é compreender como algoritmos de Machine Learning conseguem identificar padrões e formar agrupamentos em conjuntos de dados sem conhecer previamente as classes dos exemplos: as espécies reais (target) não entram no treinamento e são usadas apenas na interpretação externa dos resultados.
+* **Acesse aqui:**
+  * Arquivo GitHub: [KMeans_Iris_Aula_Guiada_Completa_Colab.ipynb](KMeans_Iris_Aula_Guiada_Completa_Colab.ipynb)
+  * **Link do Colab:** [Abrir no Google Colab](https://colab.research.google.com/drive/1wCw71HTFuDvtrP0M-bGNgkltjHtVnGep?usp=sharing)
+
 ---
 
 ## 🚀 Releases
@@ -61,3 +67,4 @@ Conforme as regras da disciplina, cada nova entrega de atividade gera um novo Re
 * **Release 4:** Relatório técnico de previsão de preço de imóveis.
 * **Release 5:** Avaliação de múltiplos modelos e GridSearchCV com Dataset Iris.
 * **Release 6:** Processamento, Pipeline SVM e Otimização com o Fishmorph Dataset.
+* **Release 7:** Aprendizado não supervisionado com K-Means no Dataset Iris: padronização, PCA, método do cotovelo, Silhouette Score e ARI.
