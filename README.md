@@ -55,12 +55,6 @@ Atividade de Aprendizado de Máquina Não Supervisionado desenvolvida no Google 
   * Arquivo GitHub: [KMeans_Iris_Aula_Guiada_Completa_Colab.ipynb](KMeans_Iris_Aula_Guiada_Completa_Colab.ipynb)
   * **Link do Google Colab:** [Abrir no Google Colab](https://colab.research.google.com/drive/1wCw71HTFuDvtrP0M-bGNgkltjHtVnGep?usp=sharing)
 
-### 8. `EdgeImpulse_NathanCarvalho`
-O objetivo desta atividade é desenvolver um sistema de reconhecimento de movimentos utilizando técnicas de Machine Learning por meio da plataforma Edge Impulse. Durante a atividade foram realizadas a coleta de dados de sensores (acelerômetro), a organização de um conjunto de dados, o desenvolvimento de um modelo de classificação, o treinamento de uma rede neural, a avaliação dos resultados e a experimentação da identificação de movimentos desconhecidos por meio de detecção de anomalias.
-* **Acesse aqui:**
-  * Arquivo GitHub: [EdgeImpulse_NathanCarvalho](https://studio.edgeimpulse.com/public/1172969/live/)
-  * **Link do Edge Impulse:** [Abrir no Edge Impulse](https://studio.edgeimpulse.com/public/1172969/live/)
-
 ---
 
 ## 🚀 Releases
